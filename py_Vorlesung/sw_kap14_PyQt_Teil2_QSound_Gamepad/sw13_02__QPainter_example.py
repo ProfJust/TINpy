@@ -23,7 +23,7 @@ class MeinFenster(QWidget):
         painter.setPen(Qt.PenStyle.NoPen)
 
         # Roten Kreis zeichnen
-        painter.drawEllipse(50, 100, 60, 60)
+        painter.drawEllipse(150, 100, 60, 60)  # x, y, r1, r2
 
         painter.end()
 

@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 from PyQt6.QtWidgets import QApplication, QWidget, QPushButton, QLabel, QGridLayout, QVBoxLayout, QHBoxLayout, QMessageBox
 
-N = 4  # Erweiterung: N = 5
+N = 5  # Erweiterung: N = 5
 BLAU = False
 ROT = True
 
