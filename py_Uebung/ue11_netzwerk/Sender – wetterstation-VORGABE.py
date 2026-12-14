@@ -6,7 +6,7 @@ import json
 IP = "127.0.0.1"
 PORT = 5000
 
-# TODO: UDP-Socket erzeugen S205 Skript
+# TODO: UDP-Socket erzeugen
 
 while True:
 
